@@ -1,6 +1,8 @@
 module.exports = {
   root: true,
 
+  ignorePatterns: ['server.mjs'],
+
   env: {
     es6: true,
     node: true,
